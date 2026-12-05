@@ -54,6 +54,15 @@ table Sales
 			annotation PBI_FormatHint = {"currencyCulture":"hu-HU"}
 		lineageTag: 08d8db7c-1e8e-4681-8101-3d9f669b2592
 
+	measure 'Triple margin' =
+			
+			
+			[Margin] * 3
+		formatString: #,0.###############\ "Ft";-#,0.###############\ "Ft";#,0.###############\ "Ft"
+		lineageTag: 49817257-b770-441e-9790-46fa38beb38b
+
+		annotation PBI_FormatHint = {"currencyCulture":"hu-HU"}
+
 	column 'Order Number'
 		dataType: int64
 		isHidden
