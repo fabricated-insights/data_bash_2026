@@ -1,7 +1,7 @@
 table Sales
 	lineageTag: 94d3ea3b-4449-4e27-903d-c961f1df5413
 
-	measure 'Sales Amount' = SUMX ( Sales, Sales[Quantity] * Sales[Net Price] )
+	measure 'Sales Amount' = SUMX ( Sales, Sales[Quantity] * Sales[Net Price] ) *2
 		formatString: #,0.00
 		lineageTag: 7c5f9a14-3465-43ab-b1e5-aeb03f4fe8ad
 
